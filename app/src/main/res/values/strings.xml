@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">HackerGPT</string>
+    <string name="tagline">AI Cybersecurity Assistant</string>
+    <string name="welcome_splash">Initializing HackerGPT...\nYour AI Cybersecurity Assistant</string>
+    <string name="skip_splash">Tap anywhere to continue</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_chat">AI Chat</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_scan">Scanner</string>
+
+    <!-- Dashboard -->
+    <string name="status_online">ONLINE</string>
+    <string name="status_offline">OFFLINE</string>
+    <string name="system_status_title">System Telemetry</string>
+    <string name="metric_ai_engine">AI Engine</string>
+    <string name="metric_network">Network</string>
+    <string name="metric_posture">Posture</string>
+    <string name="metric_checks">Tool Runs</string>
+    <string name="ai_state_ready">Gemini Ready</string>
+    <string name="ai_state_pending">Setup Pending</string>
+    <string name="posture_guarded">Guarded</string>
+    <string name="posture_offline">Offline</string>
+    <string name="feature_section_title">Command Modules</string>
+    <string name="feature_chat_title">AI Hacker Chat</string>
+    <string name="feature_chat_subtitle">Ask Gemini about defense, threat analysis &amp; hardening</string>
+    <string name="feature_tools_title">Security Tools</string>
+    <string name="feature_tools_subtitle">Password, Hash, Port Scan, WHOIS &amp; TLS Inspector</string>
+    <string name="feature_scan_title">Network Scanner</string>
+    <string name="feature_scan_subtitle">Probe reachable hosts &amp; open services on your subnet</string>
+    <string name="tips_section_title">Quick Security Checklist</string>
+
+    <!-- Chat -->
+    <string name="chat_title">HackerGPT Chat</string>
+    <string name="chat_subtitle">Defensive AI Assistant</string>
+    <string name="chat_input_hint">Ask about cybersecurity...</string>
+    <string name="chat_send_cd">Send message</string>
+    <string name="chat_clear_cd">Clear conversation</string>
+    <string name="chat_copy_cd">Copy message</string>
+    <string name="chat_retry">Retry</string>
+    <string name="chat_welcome_bot">Welcome to HackerGPT. Ask me about password hygiene, Wi-Fi hardening, phishing detection, TLS encryption, or network defense.</string>
+    <string name="chat_setup_notice">Live Gemini chat requires Firebase provisioning. The provisioning service timed out during setup—your local security tools and network scanner work fully right now.</string>
+    <string name="chat_sender_user">You</string>
+    <string name="chat_sender_bot">HackerGPT</string>
+    <string name="chat_thinking">Analyzing...</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+
+    <!-- Tools -->
+    <string name="tools_title">Security Tools</string>
+    <string name="tools_subtitle">Real on-device &amp; live network utilities</string>
+    <string name="tool_password">Password</string>
+    <string name="tool_hash">Hash</string>
+    <string name="tool_ports">Ports</string>
+    <string name="tool_whois">WHOIS</string>
+    <string name="tool_tls">TLS</string>
+    <string name="password_generate">Generate Password</string>
+    <string name="password_length_label">Length: %1$d chars</string>
+    <string name="password_entropy_label">Entropy: %.0f bits • %s</string>
+    <string name="password_upper">A-Z</string>
+    <string name="password_lower">a-z</string>
+    <string name="password_digits">0-9</string>
+    <string name="password_symbols">!@#$</string>
+    <string name="hash_input_label">Text to hash or encode</string>
+    <string name="hash_generate">Compute Hashes</string>
+    <string name="port_host_label">Target host or IP (authorized only)</string>
+    <string name="port_scan_action">Scan Common Ports</string>
+    <string name="port_scanning">Scanning...</string>
+    <string name="port_notice">Only scan systems and networks you own or have explicit permission to test.</string>
+    <string name="whois_domain_label">Domain name</string>
+    <string name="whois_lookup_action">Lookup Domain</string>
+    <string name="whois_loading">Querying RDAP &amp; DNS...</string>
+    <string name="tls_host_label">HTTPS hostname</string>
+    <string name="tls_check_action">Inspect TLS &amp; Headers</string>
+    <string name="tls_checking">Inspecting handshake...</string>
+    <string name="copy_action">Copy</string>
+    <string name="tool_output_title">Output Console</string>
+
+    <!-- Scanner -->
+    <string name="scan_title">Network Scanner</string>
+    <string name="scan_subtitle">Local subnet discovery</string>
+    <string name="scan_start">Start Scan</string>
+    <string name="scan_stop">Stop Scan</string>
+    <string name="scan_device_info">Active Interface</string>
+    <string name="scan_progress_label">Probing %1$d / %2$d hosts</string>
+    <string name="scan_empty_title">Ready to scan</string>
+    <string name="scan_empty_body">Run a sweep across your active /24 subnet to identify reachable devices and common open ports.</string>
+    <string name="scan_no_hosts">No additional hosts responded on this subnet. Some mobile or emulator NAT networks isolate peer devices.</string>
+    <string name="scan_ports_button">Scan Ports</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_banner_art">Cybersecurity radar banner background</string>
+    <string name="cd_assistant_avatar">HackerGPT AI assistant emblem</string>
+    <string name="cd_splash_logo">HackerGPT shield emblem</string>
+</resources>

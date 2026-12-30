@@ -1,0 +1,6 @@
+{
+  "name": "HackerGPT",
+  "description": "An AI-powered cybersecurity assistant with live chat, security utilities (password generator, hash calculator, encryption checker, port scanner, WHOIS lookup), and a local network scanner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
